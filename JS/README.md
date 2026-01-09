@@ -26,4 +26,4 @@ Este é um sistema de linha de comando (CLI) desenvolvido em Node.js para o gere
 3. No terminal, acesse a pasta do projeto.
 4. Execute o comando:
    ```bash
-   node index.js
+   node js/app.js
